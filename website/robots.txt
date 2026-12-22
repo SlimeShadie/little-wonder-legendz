@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://little-wonder-legends.pages.dev/sitemap.xml
